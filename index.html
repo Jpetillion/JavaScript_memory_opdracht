@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    #spelbord {
+      display: grid;
+      grid-template-columns: repeat(5, 80px);
+      gap: 10px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    .kaart {
+      width: 80px;
+      height: 80px;
+      border: 1px solid black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      background-color: lightgray;
+      cursor: pointer;
+    }
+
+    .verborgen {
+      background-color: black;
+      color: black;
+    }
+
+    .gevonden {
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <h1>Memory</h1>
+
+  <p>Aantal klikken: <span id="klikken">0</span></p>
+  <p>Score: <span id="score">0</span></p>
+  <p id="melding"></p>
+
+  <div id="spelbord"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
